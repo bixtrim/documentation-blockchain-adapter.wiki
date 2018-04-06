@@ -44,7 +44,7 @@ Content-Type: application/json
             { "code" "ETH" },
             { "pattern": "ERC20/.*" }
         ],
-        "blocks": {
+        "status": {
             "last-block-number": 87239,
             "last-block-id": "0x98239856095565fe8a346fa0277bffde9c0edbbf",
             "last-block-timestamp": 1523023116,
