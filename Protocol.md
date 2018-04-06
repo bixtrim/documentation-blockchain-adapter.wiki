@@ -141,11 +141,22 @@ Content-Type: application/json
 
 {
     "sources": [
-        { "address": { "id": "0x8b84747d97c6d35512f295d2b194aca37f7f964c", "private-key": "<...>", "timestamp": 1523023716 }, "amount": 1000000 },
-        { "address": { "id": "0x45555629aabfea138ead1c1e5f2ac3cce2add830", "private-key": "<...>", "timestamp": 1523023716 }, "amount": 2000000 },
+        {
+            "address": { "id": "0x8b84747d97c6d35512f295d2b194aca37f7f964c", "private-key": "<...>", "timestamp": 1523023716 },
+            "amount": 1000000
+        },
+        {
+            "address": { "id": "0x45555629aabfea138ead1c1e5f2ac3cce2add830", "private-key": "<...>", "timestamp": 1523023716 },
+            "amount": 2000000
+        },
     ],
-    "destination": { "address": { "id": "0x0681d8db095565fe8a346fa0277bffde9c0edbbf" }, "amount": 2500000 },
-    "remainder": { "address": { "id": "0xefd14548e5f1b1b3d7199e033b41adfdc722f416" } },
+    "destination": {
+        "address": { "id": "0x0681d8db095565fe8a346fa0277bffde9c0edbbf" },
+        "amount": 2500000
+    },
+    "remainder": {
+        "address": { "id": "0xefd14548e5f1b1b3d7199e033b41adfdc722f416" }
+    },
     "fee-per-item": 10000
 }
 ```
