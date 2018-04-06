@@ -2,7 +2,7 @@
 This document describes wire protocol between management node and cryptocurrency adapter node.
 Protocol is HTTP/REST based. No authentication or authorization implemented as these function are left for reverse proxy, behind which adapter should be deployed.
 
-All amounts are represented in smallest possible unit as integers, for instance number of Satoshis for BitCoin.
+All amounts are represented in smallest possible unit as 64bit integers, for instance number of Satoshis for BitCoin.
 
 # Currency codes
 * BTC
@@ -40,10 +40,6 @@ Content-Type: application/json
 
 {
     "data": {
-        "currencies": [
-            { "code" "ETH" },
-            { "pattern": "ERC20/.*" }
-        ],
         "status": {
             "last-block-number": 87239,
             "last-block-id": "0x98239856095565fe8a346fa0277bffde9c0edbbf",
@@ -70,9 +66,9 @@ Content-Type: application/json
 {
     "data": {
         "addresses": [
-            { "id": 0x45555629aabfea138ead1c1e5f2ac3cce2add830" },
-            { "id": 0xefd14548e5f1b1b3d7199e033b41adfdc722f416" },
-            { "id": 0x0681d8db095565fe8a346fa0277bffde9c0edbbf" }
+            { "id": "0x45555629aabfea138ead1c1e5f2ac3cce2add830" },
+            { "id": "0xefd14548e5f1b1b3d7199e033b41adfdc722f416" },
+            { "id": "0x0681d8db095565fe8a346fa0277bffde9c0edbbf" }
         ]
     }
 }
@@ -91,7 +87,7 @@ Content-Type: application/json
 ```HTTP
 HTTP/1.1 201 OK
 Content-Type: application/json
-Location: /\<cryptocurrency-code\>/addresses/0x45555629aabfea138ead1c1e5f2ac3cce2add830
+Location: /<cryptocurrency-code>/addresses/0x45555629aabfea138ead1c1e5f2ac3cce2add830
 
 {
     "data": {
@@ -150,7 +146,7 @@ Content-Type: application/json
     ],
     "destination": { "id": "0x0681d8db095565fe8a346fa0277bffde9c0edbbf" },
     "remainder": { "id": "0xefd14548e5f1b1b3d7199e033b41adfdc722f416" },
-    "amount": 2,
+    "amount": 2500000,
     "fee-per-item": 10000
 }
 ```
@@ -158,7 +154,7 @@ Content-Type: application/json
 ```HTTP
 HTTP/1.1 201 OK
 Content-Type: application/json
-Location: /\<cryptocurrency-code\>/transactions/0xf9aa61a604cb331066ba2387efc52e924c3d1c88398a52a0cd164f1763346d11
+Location: /<cryptocurrency-code>/transactions/0xf9aa61a604cb331066ba2387efc52e924c3d1c88398a52a0cd164f1763346d11
 
 {
     "data": {
