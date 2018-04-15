@@ -11,9 +11,8 @@ All amounts are represented in smallest possible unit as 64bit integers, for ins
 * DASH
 * ERC20-BXM
 
-
 # Error codes
-Adapter should respond with well-known HTTP error codes. The following code subset is recommended:
+Management node should respond with well-known HTTP error codes. The following code subset is recommended:
 * `200 OK` if previously existing data is successfully retrieved;
 * `201 Created` if some entity has being created;
 * `400 Bad Request` is request is malformed, for example body contains invalid JSON;
