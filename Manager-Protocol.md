@@ -167,7 +167,9 @@ Location: /<cryptocurrency-code>/transactions/0xf9aa61a604cb331066ba2387efc52e92
 
 {
     "data": {
-        "id": "0xf9aa61a604cb331066ba2387efc52e924c3d1c88398a52a0cd164f1763346d11",
+        "transaction": {
+            "id": "0xf9aa61a604cb331066ba2387efc52e924c3d1c88398a52a0cd164f1763346d11"
+        }
     }
 }
 ```
@@ -177,8 +179,8 @@ HTTP/1.1 402 Payment Required
 Content-Type: application/json
 
 {
-    "errors": {
-        "0x8b84747d97c6d35512f295d2b194aca37f7f964c": "insufficient funds",
-    }
+    "errors": [
+        { "0x8b84747d97c6d35512f295d2b194aca37f7f964c": "insufficient funds" }
+    ]
 }
 ```
