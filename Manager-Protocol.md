@@ -40,7 +40,7 @@ Content-Type: application/json
 {
     "data": {
         "status": {
-            "last-block" {
+            "last-block": {
                 "id": "0x98239856095565fe8a346fa0277bffde9c0edbbf",
                 "number": 87239,
                 "timestamp": 1523023116
