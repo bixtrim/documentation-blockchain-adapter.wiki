@@ -37,13 +37,13 @@ POST /<cryptocurrency-code>/blocks HTTP/1.1
                 "transactions": [
                     {
                         "id": "RSTUVWXY",
-                        "inputs": [
+                        "sources": [
                             {
                                 "address": {"id": "0x45555629aabfea138ead1c1e5f2ac3cce2add830" },
                                 "amount": 746237
                             }
                         ],
-                        "outputs": [
+                        "destinations": [
                             {
                                 "address": {"id": "0x8b84747d97c6d35512f295d2b194aca37f7f964c"},
                                 "amount": 746200
