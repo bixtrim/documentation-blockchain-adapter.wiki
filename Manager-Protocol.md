@@ -246,8 +246,12 @@ Location: /transactions/distributions/0xf9aa61a604cb331066ba2387efc52e924c3d1c88
         "successes": [
             {
                 "address": { "id": "0x8b84747d97c6d35512f295d2b194aca37f7f964c" },
-                "transaction": { "id": "0xf9aa61a604cb331066ba2387efc52e924c3d1c88398a52a0cd164f1763346d11" },
-                "amount": 1000000
+                "transactions": [
+                    {
+                        "transaction": { "id": "0xf9aa61a604cb331066ba2387efc52e924c3d1c88398a52a0cd164f1763346d11" },
+                        "amount": 1000000
+                    }
+                ]
             }
         ],
         "failures": [
